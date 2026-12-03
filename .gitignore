@@ -1,0 +1,5 @@
+kit/
+bundles
+__pycache__/
+*.pyc
+out/
